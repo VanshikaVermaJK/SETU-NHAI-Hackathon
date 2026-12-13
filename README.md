@@ -1,4 +1,4 @@
-# SETU-NHAI-Hackathon# SETU
+# SETU
 
 ### Secure, Synchronised & Traceable Engineering Intelligence for DPR Appraisal
 
