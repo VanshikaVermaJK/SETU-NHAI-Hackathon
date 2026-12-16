@@ -27,7 +27,7 @@ automatically. It merges three capabilities into one appraisal pipeline:
 
 > Pilot context: **Madhya Pradesh** National Highway projects.
 
-## How It Works
+## How It Works:
 
 ```
 DPR (PDF / documents)
@@ -70,7 +70,7 @@ _Fill in what you actually use, e.g.:_
 - Graph layer: _(graph DB / library)_
 - Interface: _(web / dashboard)_
 
-## Team
+## Team :
 
 - Dr. Hemraj Shobharam Lamkuche
 - Ruchita Tanu
